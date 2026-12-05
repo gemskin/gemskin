@@ -1,0 +1,25 @@
+========================================================================
+GEMSKIN STUDIO v5.0 — TRỌN BỘ TỔNG HỢP CHỈ VIỆC KÉO THẢ LÊN GITHUB!
+========================================================================
+
+ĐÃ HOÀN THIỆN 100% BÊN TRONG THƯ MỤC "gemskin-studio-web-v5":
+1. Nhạc nền Web "🦋 The Wandering Butterfly" (góc dưới phải, tự phát khi bấm vào web).
+2. NÂNG CẤP TOÀN DIỆN 3 gói Gemini PRO v3.0 (CÓ NHẠC THẬT 100% OFFLINE):
+   - 04-ca-phe-mua-2am-v3-PRO.zip: Tiếng mưa thật + Nhạc Lo-Fi Piano + Pomodoro + Lọc mắt + Ly bay.
+   - 05-cuc-quang-bac-cuc-v3-PRO.zip: 3 bảng màu + Nhạc Không Gian & Chuông sao + Cá Voi Tinh Vân + Bụi sao.
+   - 06-bo-5-thu-cung-bay-v3-PRO.zip: 5 thú cưng + Nhạc Hộp Nhạc + SFX vỗ đầu + Diễu hành 5 bé + Cấp Lv.
+   - Combo-6-Giao-Dien-Gemini-v5.zip: Gộp cả 6 gói Gemini (3 FREE + 3 PRO v3).
+3. ĐỦ 5 NHÂN VẬT DORAEMON CHIBI PC (Không cần Python, bò 2 bên thành PC, 21 sprite):
+   - Nobita (FREE), Doraemon v2, Shizuka (Violin + Khoai Lang), Chaien (Hát Live + Bóng Chày), Suneo (Máy Bay RC + Soi Gương)
+   - Combo-5-Nhan-Vat-Doraemon-PC.zip: Gọi cả 5 bé cùng lúc bằng 1 cú bấm CHAY_CA_5_BE.bat!
+4. Hũ Donate 100.000đ (100k): 1 mục tiêu duy nhất "Nâng cấp link web (Mua tên miền riêng)".
+5. Giá chuẩn & SALE OFF 99.99% -> 0đ (05/12 đến hết 14/12/2026):
+   - Giá thường: Đồng giá 2k • Combo 6 Gemini = 3k • Combo 5 Chibi PC = 2k.
+   - Trong 05/12 - 14/12: Tự động Sale -99.99% -> 0đ, khách bấm tải trực tiếp 1 chạm.
+   - Hết 14/12: Web TỰ ĐỘNG quay lại giá 2k / 3k kèm mã QR MoMo!
+
+CÁCH ĐƯA LÊN GITHUB TRONG 20 GIÂY:
+1. Giải nén "GemSkin-Studio-v5-UP-GITHUB-TRON-BO.zip" -> mở vào BÊN TRONG thư mục "gemskin-studio-web-v5".
+2. Vào trang gốc kho "gemskin" trên GitHub (chỗ thấy index.html) -> bấm "Add file" -> "Upload files".
+3. Nhấn Ctrl + A bôi đen tất cả file & thư mục BÊN TRONG "gemskin-studio-web-v5" -> kéo thả vào GitHub
+   -> đợi tải xong bấm "Commit changes". Đợi ~1 phút rồi nhấn Ctrl + F5 tại https://gemskin.github.io/gemskin/!
